@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uptownie Trend Tracker</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg-primary:#ffffff;--bg-secondary:#f5f5f3;--bg-tertiary:#eeede9;
+  --text-primary:#1a1a1a;--text-secondary:#555555;--text-tertiary:#888780;
+  --border-light:#e5e5e3;--border-mid:#ccccca;
+  --brand:#534AB7;--brand-light:#EEEDFE;--brand-dark:#3C3489;
+  --green:#085041;--green-light:#E1F5EE;--green-mid:#1D9E75;
+  --red:#791F1F;--red-light:#FCEBEB;--red-mid:#E24B4A;
+  --amber:#633806;--amber-light:#FAEEDA;--amber-mid:#EF9F27;
+  --blue:#0C447C;--blue-light:#E6F1FB;--blue-mid:#185FA5;
+  --radius-sm:6px;--radius-md:8px;--radius-lg:12px;
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg-primary:#1c1c1e;--bg-secondary:#2c2c2e;--bg-tertiary:#3a3a3c;
+    --text-primary:#f5f5f5;--text-secondary:#ababab;--text-tertiary:#6e6e73;
+    --border-light:#3a3a3c;--border-mid:#48484a;
+  }
+}
+body{font-family:var(--font);background:var(--bg-tertiary);color:var(--text-primary);min-height:100vh;padding:0}
+.page-wrap{max-width:960px;margin:0 auto;padding:1.5rem 1rem}
+.login-screen{max-width:340px;margin:4rem auto;padding:2rem;background:var(--bg-primary);border:0.5px solid var(--border-light);border-radius:var(--radius-lg)}
+.login-screen .logo{font-size:11px;font-weight:600;letter-spacing:.1em;color:var(--brand);margin-bottom:1.5rem;text-transform:uppercase}
+.login-screen h1{font-size:20px;font-weight:500;color:var(--text-primary);margin-bottom:4px}
+.login-screen p{font-size:13px;color:var(--text-secondary);margin-bottom:1.5rem;line-height:1.5}
+.fi{width:100%;font-size:13px;padding:8px 11px;border:0.5px solid var(--border-mid);border-radius:var(--radius-md);background:var(--bg-secondary);color:var(--text-primary);font-family:var(--font);margin-bottom:8px;outline:none}
+.fi:focus{border-color:var(--brand)}
+.btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:6px 12px;border-radius:var(--radius-md);border:0.5px solid var(--border-mid);background:var(--bg-primary);color:var(--text-primary);cursor:pointer;font-family:var(--font);transition:background .15s}
+.btn:hover{background:var(--bg-secondary)}
+.btn-primary{background:var(--brand);color:#EEEDFE;border-color:var(--brand)}
+.btn-primary:hover{background:var(--brand-dark)}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;flex-wrap:wrap;gap:8px;background:var(--bg-primary);padding:10px 14px;border-radius:var(--radius-lg);border:0.5px solid var(--border-light)}
+.topbar-logo{font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--brand);text-transform:uppercase}
+.topbar h1{font-size:14px;font-weight:500;color:var(--text-primary)}
+.upill{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--text-secondary);background:var(--bg-secondary);padding:3px 8px;border-radius:99px;border:0.5px solid var(--border-light)}
+.av{width:20px;height:20px;border-radius:50%;background:var(--brand);color:#EEEDFE;font-size:8px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.gr{background:var(--bg-primary);border-radius:var(--radius-lg);padding:8px 12px;margin-bottom:1rem;border:0.5px solid var(--border-light)}
+.gr-title{font-size:11px;font-weight:500;color:var(--text-secondary);margin-bottom:6px;display:flex;align-items:center;gap:4px}
+.gr-tags{display:flex;flex-wrap:wrap;gap:4px}
+.gtag{font-size:10px;padding:2px 8px;border-radius:99px;display:flex;align-items:center;gap:2px;font-weight:500}
+.gin{background:var(--green-light);color:var(--green)}.gout{background:var(--red-light);color:var(--red)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-bottom:1rem}
+.mc{background:var(--bg-primary);border-radius:var(--radius-md);padding:10px 12px;border:0.5px solid var(--border-light)}
+.mc .l{font-size:10px;color:var(--text-secondary);margin-bottom:3px}
+.mc .v{font-size:20px;font-weight:500;color:var(--text-primary)}
+.mc .s{font-size:9px;color:var(--text-tertiary);margin-top:1px}
+.abox{border-radius:var(--radius-md);padding:8px 11px;font-size:12px;display:flex;align-items:flex-start;gap:7px;margin-bottom:.9rem;line-height:1.5}
+.abox.hidden{display:none}
+.a-fire{background:var(--amber-light);border:0.5px solid var(--amber-mid);color:var(--amber)}
+.a-ban{background:var(--red-light);border:0.5px solid var(--red-mid);color:var(--red)}
+.tabs-wrap{background:var(--bg-primary);border-radius:var(--radius-lg);border:0.5px solid var(--border-light);margin-bottom:1rem;overflow:hidden}
+.tabs{display:flex;border-bottom:0.5px solid var(--border-light);overflow-x:auto}
+.tab{font-size:12px;padding:10px 14px;cursor:pointer;border:none;background:none;color:var(--text-secondary);font-family:var(--font);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tab.active{color:var(--text-primary);border-bottom-color:var(--brand);font-weight:500}
+.panel{display:none;padding:14px}.panel.active{display:block}
+.stitle{font-size:10px;font-weight:600;color:var(--text-secondary);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.add-form{background:var(--bg-secondary);border-radius:var(--radius-md);padding:12px;margin-bottom:1rem}
+.add-form .ft{font-size:12px;font-weight:500;color:var(--text-primary);margin-bottom:8px}
+.fr{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.fr input,.fr select,.fr textarea{font-size:12px;border:0.5px solid var(--border-mid);border-radius:var(--radius-md);padding:5px 9px;background:var(--bg-primary);color:var(--text-primary);font-family:var(--font);outline:none}
+.fr input:focus,.fr select:focus,.fr textarea:focus{border-color:var(--brand)}
+.fr input[type=text],.fr input[type=url]{flex:1;min-width:120px}
+.fr select{min-width:100px}
+.fr textarea{width:100%;resize:none;line-height:1.5}
+.src-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:7px;font-size:11px;color:var(--text-secondary)}
+.src-row label{display:flex;align-items:center;gap:3px;cursor:pointer}
+.src-row input[type=checkbox]{accent-color:var(--brand)}
+.img-up{border:1.5px dashed var(--border-mid);border-radius:var(--radius-md);padding:12px;text-align:center;cursor:pointer;margin-bottom:7px;font-size:12px;color:var(--text-secondary);transition:background .15s}
+.img-up:hover{background:var(--bg-primary)}
+.img-prev{width:100%;max-height:110px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:7px;display:none}
+.ai-strip{background:var(--brand-light);border-radius:var(--radius-md);padding:8px 10px;margin-bottom:7px;display:none;border:0.5px solid #AFA9EC}
+.ai-strip .ai-title{font-size:11px;font-weight:500;color:var(--brand-dark);margin-bottom:5px;display:flex;align-items:center;gap:4px}
+.ai-chips{display:flex;flex-wrap:wrap;gap:4px}
+.ai-chip{font-size:10px;background:#fff;border:0.5px solid #AFA9EC;border-radius:99px;padding:2px 7px;color:var(--brand-dark)}
+.ai-chip span{color:var(--brand);font-weight:600}
+.sig-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-bottom:1rem}
+.sig-card{background:var(--bg-primary);border:0.5px solid var(--border-light);border-radius:var(--radius-lg);overflow:hidden}
+.sig-card.conv3{border-color:var(--green-mid);border-width:1.5px}
+.sig-img-ph{width:100%;height:110px;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;color:var(--text-tertiary);font-size:11px;flex-direction:column;gap:3px}
+.sig-body{padding:10px 12px}
+.sig-name{font-size:13px;font-weight:500;color:var(--text-primary);margin-bottom:3px}
+.sig-meta{font-size:11px;color:var(--text-secondary);margin-bottom:5px}
+.sig-traits{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:5px}
+.trait{font-size:9px;padding:2px 6px;border-radius:99px;background:var(--bg-secondary);color:var(--text-secondary);border:0.5px solid var(--border-light)}
+.trait span{color:var(--text-primary);font-weight:500}
+.sig-obs{font-size:11px;color:var(--text-secondary);line-height:1.5;margin-bottom:5px;border-left:2px solid var(--border-mid);padding-left:7px}
+.sig-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px;margin-top:6px}
+.src-dots{display:flex;gap:2px}
+.dot{width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:7px;font-weight:600}
+.dot.on{background:var(--brand);color:#EEEDFE}
+.dot.off{background:var(--bg-secondary);color:var(--text-tertiary);border:0.5px solid var(--border-light)}
+.sbadge{font-size:10px;padding:2px 7px;border-radius:var(--radius-sm);font-weight:500}
+.s1{background:var(--brand-light);color:var(--brand-dark)}
+.s2{background:var(--amber-light);color:var(--amber)}
+.s3{background:var(--green-light);color:var(--green)}
+.sb{background:var(--red-light);color:var(--red)}
+.empty{text-align:center;padding:2.5rem;color:var(--text-tertiary);font-size:13px}
+.empty i{font-size:26px;display:block;margin-bottom:8px}
+.creator-card{background:var(--bg-primary);border:0.5px solid var(--border-light);border-radius:var(--radius-lg);padding:12px 14px;margin-bottom:8px}
+.creator-card .ch{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:5px}
+.creator-card .cn{font-size:13px;font-weight:500;color:var(--text-primary)}
+.creator-card .ca{font-size:11px;color:var(--blue-mid);text-decoration:none}
+.creator-card .ca:hover{text-decoration:underline}
+.creator-card .cm{font-size:11px;color:var(--text-secondary);margin-bottom:5px}
+.cstat{display:flex;gap:12px;margin-top:6px;font-size:11px;color:var(--text-secondary);flex-wrap:wrap}
+.cstat-v{font-weight:500;color:var(--text-primary)}
+.eng-dot{width:7px;height:7px;border-radius:50%;display:inline-block;margin-right:3px}
+.info-box{background:var(--bg-secondary);border-radius:var(--radius-md);padding:10px 12px;margin-bottom:12px;font-size:12px;color:var(--text-secondary);line-height:1.7;border-left:3px solid var(--brand)}
+.info-box strong{color:var(--text-primary);font-weight:500}
+.bar-row{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.bar-lbl{font-size:11px;color:var(--text-primary);min-width:90px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-bg{flex:1;height:5px;background:var(--bg-secondary);border-radius:99px;overflow:hidden}
+.bar-fill{height:5px;border-radius:99px}
+.bar-val{font-size:10px;color:var(--text-secondary);min-width:20px;text-align:right}
+.pat-card{background:var(--bg-primary);border:0.5px solid var(--border-light);border-radius:var(--radius-lg);padding:10px 12px}
+.pat-card .pc-l{font-size:10px;color:var(--text-secondary);margin-bottom:7px;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.rec-card{background:var(--bg-secondary);border-radius:var(--radius-lg);padding:10px 12px;margin-bottom:8px;border-left:3px solid var(--brand)}
+.rec-card .rh{font-size:13px;font-weight:500;color:var(--text-primary);margin-bottom:3px}
+.rec-card .rb{font-size:12px;color:var(--text-secondary);line-height:1.6}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-bottom:1rem}
+.tc{background:var(--bg-primary);border:0.5px solid var(--border-light);border-radius:var(--radius-lg);padding:10px 12px}
+.tc .th{display:flex;align-items:center;gap:7px;margin-bottom:7px}
+.tc .tn{font-size:12px;font-weight:500;color:var(--text-primary)}
+.tc .tr{font-size:10px;color:var(--text-secondary)}
+.prog-bg{height:4px;background:var(--bg-secondary);border-radius:99px;overflow:hidden;margin-bottom:3px}
+.prog-fill{height:4px;border-radius:99px}
+.tc-st{display:flex;justify-content:space-between;font-size:10px;color:var(--text-secondary)}
+.sdot{width:7px;height:7px;border-radius:50%;display:inline-block;margin-right:3px}
+.week-sel{font-size:11px;padding:4px 8px;border-radius:var(--radius-md);border:0.5px solid var(--border-mid);background:var(--bg-primary);color:var(--text-primary);font-family:var(--font);outline:none}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+
+<div id="loginScreen" class="login-screen">
+  <div class="logo">Uptownie</div>
+  <h1>Trend tracker</h1>
+  <p>Weekly signal monitoring — western wear only. Sign in to log signals and build your creator watchlist.</p>
+  <input class="fi" id="lName" type="text" placeholder="Your name" />
+  <select class="fi" id="lRole">
+    <option value="">Select your role</option>
+    <option>Trend researcher</option>
+    <option>Merchandiser</option>
+    <option>Designer</option>
+    <option>Manager</option>
+  </select>
+  <button class="btn btn-primary" style="width:100%;justify-content:center;padding:9px" onclick="doLogin()">Sign in ↗</button>
+</div>
+
+<div id="mainApp" style="display:none">
+
+<div class="topbar">
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="topbar-logo">Uptownie</div>
+    <h1>Trend tracker</h1>
+    <div class="upill"><div class="av" id="uAv"></div><span id="uNm"></span></div>
+  </div>
+  <div style="display:flex;align-items:center;gap:6px">
+    <select class="week-sel" id="wkSel"></select>
+    <button class="btn" onclick="doLogout()">Sign out</button>
+  </div>
+</div>
+
+<div class="gr">
+  <div class="gr-title"><i class="ti ti-shield-check"></i> Guardrails — western wear only</div>
+  <div class="gr-tags">
+    <span class="gtag gin"><i class="ti ti-check"></i>Co-ords</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Shirts</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Tops</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>T-shirts</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Dresses</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Bottoms</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Sweaters / Cardigans</span>
+    <span class="gtag gin"><i class="ti ti-check"></i>Polo knits</span>
+    <span class="gtag gout"><i class="ti ti-x"></i>Accessories</span>
+    <span class="gtag gout"><i class="ti ti-x"></i>Activewear</span>
+    <span class="gtag gout"><i class="ti ti-x"></i>Ethnic / fusion</span>
+    <span class="gtag gout"><i class="ti ti-x"></i>Swimwear</span>
+    <span class="gtag gout"><i class="ti ti-x"></i>Athleisure</span>
+  </div>
+</div>
+
+<div id="convAlert" class="abox a-fire hidden"><i class="ti ti-flame"></i><span id="convMsg"></span></div>
+
+<div class="metrics">
+  <div class="mc"><div class="l">Signals this week</div><div class="v" id="mT">0</div><div class="s">in scope</div></div>
+  <div class="mc"><div class="l">High conviction</div><div class="v" id="mC">0</div><div class="s">3+ sources</div></div>
+  <div class="mc"><div class="l">AI traits</div><div class="v" id="mTr">0</div><div class="s">extracted</div></div>
+  <div class="mc"><div class="l">Active creators</div><div class="v" id="mCr">0</div><div class="s">on watchlist</div></div>
+  <div class="mc"><div class="l">Team active</div><div class="v" id="mTm">0</div><div class="s">this week</div></div>
+  <div class="mc"><div class="l">Blocked</div><div class="v" id="mB" style="color:#A32D2D">0</div><div class="s">out of scope</div></div>
+</div>
+
+<div class="tabs-wrap">
+  <div class="tabs">
+    <button class="tab active" onclick="sw('log')">Weekly log</button>
+    <button class="tab" onclick="sw('creators')">Creator watchlist</button>
+    <button class="tab" onclick="sw('patterns')">Pattern intelligence</button>
+    <button class="tab" onclick="sw('team')">Team activity</button>
+    <button class="tab" onclick="sw('archive')">All signals</button>
+  </div>
+
+  <div id="panel-log" class="panel active">
+    <div class="add-form">
+      <div class="ft">Add a signal</div>
+      <div class="fr">
+        <input type="text" id="fP" placeholder="Product or silhouette name" style="flex:2;min-width:140px" />
+        <select id="fC">
+          <option value="">Category</option>
+          <option>Co-ords</option><option>Shirts</option><option>Tops</option><option>T-shirts</option>
+          <option>Dresses</option><option>Bottoms</option><option>Sweaters / Cardigans</option><option>Polo knits</option>
+          <option value="BLOCKED:Accessories">Accessories ✗</option>
+          <option value="BLOCKED:Activewear">Activewear ✗</option>
+          <option value="BLOCKED:Ethnic">Ethnic ✗</option>
+          <option value="BLOCKED:Swimwear">Swimwear ✗</option>
+        </select>
+        <select id="fA"><option value="">Action</option><option>Watch</option><option>Sample</option><option>Develop</option><option>Pass</option></select>
+      </div>
+      <div class="fr"><textarea id="fO" rows="2" placeholder="Observation — or leave blank and upload image. AI will extract characteristics automatically."></textarea></div>
+      <div class="fr"><input type="url" id="fL" placeholder="Original link — post URL, ad URL, Pinterest pin, TikTok CC link" /></div>
+      <div class="img-up" id="imgUp" onclick="document.getElementById('fImg').click()">
+        <i class="ti ti-photo" style="font-size:20px;display:block;margin-bottom:4px"></i>
+        Upload screenshot — AI extracts silhouette, fabric, sleeve type, colour and more
+      </div>
+      <input type="file" id="fImg" accept="image/*" style="display:none" onchange="handleImg(this)" />
+      <img id="imgPv" class="img-prev" alt="preview" />
+      <div class="ai-strip" id="aiStrip">
+        <div class="ai-title"><i class="ti ti-sparkles"></i><span id="aiSt">Analysing image...</span></div>
+        <div class="ai-chips" id="aiChips"></div>
+      </div>
+      <div class="src-row">
+        <span style="font-weight:500;align-self:center">Sources spotted:</span>
+        <label><input type="checkbox" id="s0"> TikTok CC</label>
+        <label><input type="checkbox" id="s1"> Meta Ads</label>
+        <label><input type="checkbox" id="s2"> Pinterest</label>
+        <label><input type="checkbox" id="s3"> Google Trends</label>
+        <label><input type="checkbox" id="s4"> Modash</label>
+        <label><input type="checkbox" id="s5"> IG incognito</label>
+        <label><input type="checkbox" id="s6"> Zara/H&M</label>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center;margin-top:6px">
+        <button class="btn btn-primary" onclick="addSig()">Save signal ↗</button>
+        <div id="bWarn" class="abox a-ban hidden" style="margin:0;padding:4px 8px;font-size:11px"><i class="ti ti-ban"></i><span id="bMsg"></span></div>
+      </div>
+    </div>
+    <div class="stitle">This week's signals</div>
+    <div id="sigGrid" class="sig-grid"></div>
+    <div id="logEmpty" class="empty"><i class="ti ti-antenna-bars-1"></i>No signals yet this week. Upload a screenshot to get started.</div>
+  </div>
+
+  <div id="panel-creators" class="panel">
+    <div class="info-box">
+      <strong>Build this list from Meta Creator Marketplace — not from any external recommendation.</strong><br>
+      Go to business.facebook.com/creatormarketplace → Filter: Fashion & Beauty · India · Women 18–30 · 30K–300K followers → Sort by engagement rate. Add creators you find there below. Good engagement: 4%+ under 100K followers, 2.5%+ for 100K–300K. Refresh this list every 6–8 weeks.
+    </div>
+    <div class="add-form">
+      <div class="ft">Add a creator</div>
+      <div class="fr">
+        <input type="text" id="cHandle" placeholder="@instagram handle" style="min-width:120px" />
+        <input type="text" id="cName" placeholder="Creator name" style="min-width:110px" />
+        <input type="text" id="cFollowers" placeholder="Followers (e.g. 85K)" style="min-width:90px" />
+        <input type="text" id="cEng" placeholder="Engagement % (e.g. 4.2)" style="min-width:90px" />
+      </div>
+      <div class="fr">
+        <select id="cTier">
+          <option value="">Tier</option>
+          <option>Nano (10K–30K)</option><option>Micro (30K–100K)</option><option>Mid (100K–300K)</option><option>Macro (300K+)</option>
+        </select>
+        <input type="text" id="cAudience" placeholder="Audience (e.g. 75% India, age 18–25)" style="flex:1;min-width:130px" />
+        <input type="text" id="cContent" placeholder="Content type (e.g. coords, dresses)" style="flex:1;min-width:120px" />
+      </div>
+      <div class="fr">
+        <input type="text" id="cAddedBy" placeholder="Added by" style="min-width:100px" />
+        <select id="cStatus">
+          <option value="Active">Active — check weekly</option>
+          <option value="Watch">Watch — check monthly</option>
+          <option value="Paused">Paused — engagement dropped</option>
+        </select>
+      </div>
+      <button class="btn btn-primary" style="margin-top:6px" onclick="addCreator()">Add to watchlist ↗</button>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;gap:6px">
+      <div class="stitle" style="margin:0">Creator watchlist</div>
+      <div style="display:flex;gap:5px">
+        <select class="week-sel" id="cFilterStatus" onchange="renderCreators()">
+          <option value="">All status</option><option>Active</option><option>Watch</option><option>Paused</option>
+        </select>
+        <select class="week-sel" id="cFilterTier" onchange="renderCreators()">
+          <option value="">All tiers</option>
+          <option>Nano (10K–30K)</option><option>Micro (30K–100K)</option><option>Mid (100K–300K)</option><option>Macro (300K+)</option>
+        </select>
+      </div>
+    </div>
+    <div id="creatorList"></div>
+    <div id="creatorEmpty" class="empty"><i class="ti ti-users"></i>No creators yet. Find them in Meta Creator Marketplace and add them here.</div>
+  </div>
+
+  <div id="panel-patterns" class="panel">
+    <div class="stitle" style="margin-bottom:12px">Recurring characteristics across all signals</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-bottom:1.2rem" id="patGrid"></div>
+    <div class="stitle" style="margin-top:.8rem;margin-bottom:8px">What this means for Uptownie</div>
+    <div id="recList"></div>
+  </div>
+
+  <div id="panel-team" class="panel">
+    <div class="stitle">Team activity this week</div>
+    <div class="team-grid" id="teamGrid"></div>
+    <div class="stitle" style="margin-top:1rem">All-time contributions</div>
+    <div id="teamAll"></div>
+  </div>
+
+  <div id="panel-archive" class="panel">
+    <div class="stitle">All signals — all weeks</div>
+    <div id="arcList"></div>
+    <div id="arcEmpty" class="empty"><i class="ti ti-archive"></i>No signals yet.</div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<script>
+const SRCS=['TikTok CC','Meta Ads','Pinterest','Google Trends','Modash','IG incognito','Zara/H&M'];
+const ABBR=['TK','MA','PI','GT','MD','IG','ZH'];
+const TRAIT_KEYS=['silhouette','sleeve','neckline','fabric','fit','colour','occasion','print'];
+const TRAIT_LABELS={silhouette:'Silhouette',sleeve:'Sleeve',neckline:'Neckline',fabric:'Fabric',fit:'Fit',colour:'Colour',occasion:'Occasion',print:'Print'};
+const TRAIT_COLORS={silhouette:'#534AB7',sleeve:'#1D9E75',neckline:'#D85A30',fabric:'#185FA5',fit:'#993556',colour:'#854F0B',occasion:'#0F6E56',print:'#3C3489'};
+const STATUS_COL={Active:'#1D9E75',Watch:'#EF9F27',Paused:'#888780'};
+const AV_COLORS=['#534AB7','#1D9E75','#D85A30','#185FA5','#993556','#854F0B'];
+
+let sigs=[],creators=[],users={},currentUser=null,pendingTraits=null,pendingImg='';
+function load(k,d){try{return JSON.parse(localStorage.getItem(k)||d)}catch(e){return JSON.parse(d)}}
+sigs=load('ut_sigs','[]');creators=load('ut_creators','[]');users=load('ut_users','{}');
+
+function save(){localStorage.setItem('ut_sigs',JSON.stringify(sigs));localStorage.setItem('ut_creators',JSON.stringify(creators));localStorage.setItem('ut_users',JSON.stringify(users));}
+
+function getWeeks(){
+  const ws=[];const now=new Date();const dy=now.getDay();
+  const mon=new Date(now);mon.setDate(now.getDate()-(dy===0?6:dy-1));
+  for(let i=0;i<12;i++){const x=new Date(mon);x.setDate(mon.getDate()-i*7);ws.push({key:x.toISOString().slice(0,10),label:x.toLocaleDateString('en-IN',{day:'numeric',month:'short'})+' week'});}
+  return ws;
+}
+const weeks=getWeeks();
+const wkSel=document.getElementById('wkSel');
+weeks.forEach((w,i)=>{const o=document.createElement('option');o.value=w.key;o.textContent=w.label;if(i===0)o.selected=true;wkSel.appendChild(o);});
+wkSel.addEventListener('change',renderAll);
+const cw=()=>wkSel.value;
+
+function ini(n){return(n||'?').split(' ').map(w=>w[0]).join('').toUpperCase().slice(0,2);}
+function avc(n){let h=0;for(let c of(n||''))h=(h*31+c.charCodeAt(0))%AV_COLORS.length;return AV_COLORS[h];}
+
+function doLogin(){
+  const name=document.getElementById('lName').value.trim();
+  const role=document.getElementById('lRole').value;
+  if(!name||!role)return;
+  currentUser={name,role};
+  if(!users[name])users[name]={name,role,weeks:{}};
+  users[name].role=role;
+  if(!users[name].weeks[cw()])users[name].weeks[cw()]={logins:0,signals:0,lastSeen:null};
+  users[name].weeks[cw()].logins++;
+  users[name].weeks[cw()].lastSeen=new Date().toISOString();
+  save();
+  document.getElementById('loginScreen').style.display='none';
+  document.getElementById('mainApp').style.display='block';
+  document.getElementById('uNm').textContent=name;
+  const av=document.getElementById('uAv');av.textContent=ini(name);av.style.background=avc(name);
+  renderAll();
+}
+function doLogout(){
+  currentUser=null;
+  document.getElementById('loginScreen').style.display='block';
+  document.getElementById('mainApp').style.display='none';
+  document.getElementById('lName').value='';document.getElementById('lRole').value='';
+}
+
+async function handleImg(inp){
+  const f=inp.files[0];if(!f)return;
+  const reader=new FileReader();
+  reader.onload=async e=>{
+    pendingImg=e.target.result;
+    const pv=document.getElementById('imgPv');pv.src=pendingImg;pv.style.display='block';
+    document.getElementById('imgUp').style.display='none';
+    const strip=document.getElementById('aiStrip');strip.style.display='block';
+    document.getElementById('aiSt').textContent='Analysing image...';
+    document.getElementById('aiChips').innerHTML='<span style="font-size:11px;color:#534AB7"><i class="ti ti-loader"></i> Extracting characteristics...</span>';
+    pendingTraits=null;
+    try{
+      const b64=pendingImg.split(',')[1];
+      const resp=await fetch('https://api.anthropic.com/v1/messages',{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({
+          model:'claude-sonnet-4-6',max_tokens:800,
+          system:'You are a fashion analyst for Uptownie, an Indian women western wear brand. Analyse the garment image and return ONLY valid JSON with these exact keys: silhouette, sleeve, neckline, fabric, fit, colour, occasion, print, summary. Be specific and concise. Use "n/a" if not visible. No markdown, no preamble — only the raw JSON object.',
+          messages:[{role:'user',content:[{type:'image',source:{type:'base64',media_type:'image/jpeg',data:b64}},{type:'text',text:'Extract all fashion characteristics for trend analysis.'}]}]
+        })
+      });
+      const data=await resp.json();
+      const txt=data.content?.find(c=>c.type==='text')?.text||'{}';
+      pendingTraits=JSON.parse(txt.replace(/```json|```/g,'').trim());
+      document.getElementById('aiSt').textContent='Characteristics extracted';
+      const chips=document.getElementById('aiChips');chips.innerHTML='';
+      TRAIT_KEYS.forEach(k=>{
+        if(pendingTraits[k]&&pendingTraits[k]!=='n/a'){
+          const c=document.createElement('span');c.className='ai-chip';
+          c.innerHTML=`${TRAIT_LABELS[k]}: <span>${pendingTraits[k]}</span>`;chips.appendChild(c);
+        }
+      });
+      if(pendingTraits.summary&&!document.getElementById('fO').value)document.getElementById('fO').value=pendingTraits.summary;
+    }catch(err){
+      document.getElementById('aiSt').textContent='Could not extract — fill in manually';
+      document.getElementById('aiChips').innerHTML='';pendingTraits=null;
+    }
+  };
+  reader.readAsDataURL(f);
+}
+
+function conv(sources,blocked){
+  if(blocked)return{lbl:'Out of scope',lvl:0};
+  const n=sources.filter(Boolean).length;
+  return n>=3?{lbl:'3+ sources',lvl:3}:n===2?{lbl:'2 sources',lvl:2}:{lbl:'1 source',lvl:1};
+}
+
+function addSig(){
+  if(!currentUser)return;
+  const prod=document.getElementById('fP').value.trim();
+  const catRaw=document.getElementById('fC').value;
+  const act=document.getElementById('fA').value;
+  const obs=document.getElementById('fO').value.trim();
+  const link=document.getElementById('fL').value.trim();
+  if(!prod){document.getElementById('fP').focus();return;}
+  const blocked=catRaw.startsWith('BLOCKED:');
+  const cat=blocked?catRaw.replace('BLOCKED:',''):catRaw;
+  const sources=[0,1,2,3,4,5,6].map(i=>document.getElementById('s'+i).checked);
+  sigs.push({week:cw(),prod,cat,sources,act,obs,link,img:pendingImg,traits:pendingTraits,blocked,id:Date.now(),user:currentUser.name});
+  if(users[currentUser.name]){
+    if(!users[currentUser.name].weeks[cw()])users[currentUser.name].weeks[cw()]={logins:0,signals:0,lastSeen:null};
+    users[currentUser.name].weeks[cw()].signals++;
+    users[currentUser.name].weeks[cw()].lastSeen=new Date().toISOString();
+  }
+  save();
+  ['fP','fO','fL'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('fC').value='';document.getElementById('fA').value='';document.getElementById('fImg').value='';
+  const pv=document.getElementById('imgPv');pv.src='';pv.style.display='none';
+  document.getElementById('imgUp').style.display='block';document.getElementById('aiStrip').style.display='none';
+  document.getElementById('aiChips').innerHTML='';
+  [0,1,2,3,4,5,6].forEach(i=>{document.getElementById('s'+i).checked=false;});
+  pendingTraits=null;pendingImg='';
+  if(blocked){
+    document.getElementById('bMsg').textContent=cat+' is out of scope — logged but no action needed.';
+    document.getElementById('bWarn').classList.remove('hidden');
+    setTimeout(()=>document.getElementById('bWarn').classList.add('hidden'),4000);
+  }
+  renderAll();
+}
+
+function delSig(id){
+  if(!confirm('Remove this signal?'))return;
+  sigs=sigs.filter(s=>s.id!==id);save();renderAll();
+}
+
+function addCreator(){
+  const handle=document.getElementById('cHandle').value.trim();
+  if(!handle){document.getElementById('cHandle').focus();return;}
+  const eng=parseFloat(document.getElementById('cEng').value)||0;
+  creators.push({
+    id:Date.now(),handle,
+    name:document.getElementById('cName').value.trim(),
+    followers:document.getElementById('cFollowers').value.trim(),
+    engagement:eng,
+    tier:document.getElementById('cTier').value,
+    audience:document.getElementById('cAudience').value.trim(),
+    content:document.getElementById('cContent').value.trim(),
+    addedBy:document.getElementById('cAddedBy').value.trim()||currentUser?.name||'',
+    status:document.getElementById('cStatus').value,
+    addedDate:new Date().toISOString().slice(0,10)
+  });
+  save();
+  ['cHandle','cName','cFollowers','cEng','cAudience','cContent','cAddedBy'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('cTier').value='';document.getElementById('cStatus').value='Active';
+  renderMetrics();renderCreators();
+}
+
+function delCreator(id){
+  if(!confirm('Remove this creator?'))return;
+  creators=creators.filter(c=>c.id!==id);save();renderMetrics();renderCreators();
+}
+
+function updateCreatorStatus(id,val){
+  const c=creators.find(x=>x.id===id);if(c){c.status=val;save();renderCreators();}
+}
+
+function renderCreators(){
+  const list=document.getElementById('creatorList');
+  const empty=document.getElementById('creatorEmpty');
+  const sf=document.getElementById('cFilterStatus').value;
+  const tf=document.getElementById('cFilterTier').value;
+  let filtered=creators.filter(c=>(!sf||c.status===sf)&&(!tf||c.tier===tf));
+  list.innerHTML='';
+  if(!filtered.length){empty.style.display='block';return;}
+  empty.style.display='none';
+  filtered.sort((a,b)=>(b.engagement||0)-(a.engagement||0)).forEach(c=>{
+    const eng=c.engagement||0;
+    const engCol=eng>=4?'#1D9E75':eng>=2.5?'#EF9F27':'#E24B4A';
+    const scol=STATUS_COL[c.status]||'#888780';
+    const card=document.createElement('div');card.className='creator-card';
+    card.innerHTML=`
+      <div class="ch">
+        <div>
+          <div class="cn">${c.name||c.handle}</div>
+          <a class="ca" href="https://instagram.com/${c.handle.replace('@','')}" target="_blank">${c.handle}</a>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <select onchange="updateCreatorStatus(${c.id},this.value)" style="font-size:11px;padding:3px 6px;border-radius:6px;border:0.5px solid #ccc;font-family:inherit;background:var(--bg-secondary);color:var(--text-primary)">
+            <option ${c.status==='Active'?'selected':''}>Active</option>
+            <option ${c.status==='Watch'?'selected':''}>Watch</option>
+            <option ${c.status==='Paused'?'selected':''}>Paused</option>
+          </select>
+          <button onclick="delCreator(${c.id})" style="background:none;border:none;cursor:pointer;color:var(--text-tertiary);font-size:14px;padding:0;line-height:1" title="Remove"><i class="ti ti-trash"></i></button>
+        </div>
+      </div>
+      <div class="cm">${c.tier||'—'}${c.followers?' · '+c.followers+' followers':''}</div>
+      <div class="cstat">
+        <span><span class="eng-dot" style="background:${engCol}"></span>Engagement <span class="cstat-v" style="color:${engCol}">${eng?eng+'%':'—'}</span></span>
+        <span>Added by <span class="cstat-v">${c.addedBy||'—'}</span></span>
+        <span>Date <span class="cstat-v">${c.addedDate||'—'}</span></span>
+      </div>
+      ${c.audience?`<div style="font-size:11px;color:var(--text-secondary);margin-top:5px"><i class="ti ti-users" style="font-size:12px"></i> ${c.audience}</div>`:''}
+      ${c.content?`<div style="font-size:11px;color:var(--text-secondary);margin-top:2px"><i class="ti ti-tag" style="font-size:12px"></i> ${c.content}</div>`:''}
+      <div style="margin-top:7px;padding-top:7px;border-top:0.5px solid var(--border-light);display:flex;align-items:center;justify-content:space-between">
+        <span style="font-size:11px;font-weight:500;color:${scol}"><span class="sdot" style="background:${scol}"></span>${c.status}</span>
+        <a href="https://instagram.com/${c.handle.replace('@','')}" target="_blank" style="font-size:11px;color:var(--blue-mid);display:flex;align-items:center;gap:3px;text-decoration:none"><i class="ti ti-external-link" style="font-size:12px"></i>Open profile</a>
+      </div>`;
+    list.appendChild(card);
+  });
+}
+
+function renderLog(){
+  const ws=sigs.filter(s=>s.week===cw());
+  const grid=document.getElementById('sigGrid');
+  const empty=document.getElementById('logEmpty');
+  grid.innerHTML='';
+  if(!ws.length){empty.style.display='block';return;}
+  empty.style.display='none';
+  ws.forEach(s=>{
+    const c=conv(s.sources,s.blocked);
+    const bc=s.blocked?'sb':c.lvl===3?'s3':c.lvl===2?'s2':'s1';
+    const dots=s.sources.map((h,i)=>`<span class="dot ${h?'on':'off'}" title="${SRCS[i]}">${ABBR[i]}</span>`).join('');
+    const traitsHtml=s.traits?TRAIT_KEYS.filter(k=>s.traits[k]&&s.traits[k]!=='n/a').map(k=>`<span class="trait">${TRAIT_LABELS[k]}: <span>${s.traits[k]}</span></span>`).join(''):'';
+    const card=document.createElement('div');
+    card.className='sig-card'+(c.lvl===3&&!s.blocked?' conv3':'');
+    card.innerHTML=`
+      ${s.img?`<img src="${s.img}" style="width:100%;height:110px;object-fit:cover;display:block" alt="${s.prod}" />`:`<div class="sig-img-ph"><i class="ti ti-photo" style="font-size:20px"></i><span>No image</span></div>`}
+      <div class="sig-body">
+        <div class="sig-name">${s.prod}${s.blocked?' <span style="font-size:10px;color:#A32D2D">(blocked)</span>':''}</div>
+        <div class="sig-meta">${s.cat||'—'}${s.act?' · '+s.act:''} · <span style="color:var(--text-tertiary)">${s.user||''}</span></div>
+        ${traitsHtml?`<div class="sig-traits">${traitsHtml}</div>`:''}
+        ${s.obs?`<div class="sig-obs">${s.obs.slice(0,130)}${s.obs.length>130?'…':''}</div>`:''}
+        ${s.link?`<a href="${s.link}" target="_blank" style="font-size:11px;color:var(--blue-mid);display:flex;align-items:center;gap:3px;text-decoration:none;margin-bottom:4px"><i class="ti ti-external-link" style="font-size:12px"></i>View source</a>`:''}
+        <div class="sig-footer">
+          <div class="src-dots">${dots}</div>
+          <span class="sbadge ${bc}">${c.lbl}</span>
+          <button onclick="delSig(${s.id})" style="background:none;border:none;cursor:pointer;color:var(--text-tertiary);font-size:14px;padding:0;line-height:1" title="Remove"><i class="ti ti-trash"></i></button>
+        </div>
+      </div>`;
+    grid.appendChild(card);
+  });
+}
+
+function renderMetrics(){
+  const ws=sigs.filter(s=>s.week===cw());
+  const strong=ws.filter(s=>!s.blocked&&s.sources.filter(Boolean).length>=3).length;
+  const withT=sigs.filter(s=>!s.blocked&&s.traits).length;
+  const active=new Set(ws.filter(s=>!s.blocked).map(s=>s.user).filter(Boolean)).size;
+  const bl=ws.filter(s=>s.blocked).length;
+  document.getElementById('mT').textContent=ws.filter(s=>!s.blocked).length;
+  document.getElementById('mC').textContent=strong;
+  document.getElementById('mTr').textContent=withT;
+  document.getElementById('mCr').textContent=creators.filter(c=>c.status==='Active').length;
+  document.getElementById('mTm').textContent=active;
+  document.getElementById('mB').textContent=bl;
+  const high=ws.filter(s=>!s.blocked&&s.sources.filter(Boolean).length>=3);
+  const ab=document.getElementById('convAlert');
+  if(high.length){
+    document.getElementById('convMsg').textContent='High conviction this week: '+high.map(s=>s.prod).join(', ')+' — spotted across 3+ sources. Flag to Priyanka immediately.';
+    ab.classList.remove('hidden');
+  }else ab.classList.add('hidden');
+}
+
+function renderPatterns(){
+  const active=sigs.filter(s=>!s.blocked&&s.traits);
+  const pg=document.getElementById('patGrid');const rl=document.getElementById('recList');
+  pg.innerHTML='';rl.innerHTML='';
+  if(!active.length){pg.innerHTML='<div class="empty" style="grid-column:1/-1"><i class="ti ti-sparkles"></i>Upload screenshots with signals to start building pattern intelligence.</div>';return;}
+  const freq={};TRAIT_KEYS.forEach(k=>{freq[k]={};});
+  active.forEach(s=>{TRAIT_KEYS.forEach(k=>{const v=s.traits[k];if(v&&v!=='n/a'){v.split(',').map(x=>x.trim().toLowerCase()).forEach(val=>{if(val)freq[k][val]=(freq[k][val]||0)+1;});}});});
+  TRAIT_KEYS.forEach(k=>{
+    const entries=Object.entries(freq[k]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    if(!entries.length)return;
+    const max=entries[0][1];const col=TRAIT_COLORS[k];
+    const card=document.createElement('div');card.className='pat-card';
+    card.innerHTML=`<div class="pc-l" style="color:${col}">${TRAIT_LABELS[k]}</div>`;
+    entries.forEach(([val,count])=>{const pct=Math.round((count/max)*100);card.innerHTML+=`<div class="bar-row"><span class="bar-lbl">${val}</span><div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div><span class="bar-val">${count}</span></div>`;});
+    pg.appendChild(card);
+  });
+  const top=k=>Object.entries(freq[k]||{}).sort((a,b)=>b[1]-a[1])[0];
+  const tS=top('silhouette'),tF=top('fabric'),tC=top('colour'),tSl=top('sleeve'),tO=top('occasion');
+  const recs=[];
+  if(tS&&tF)recs.push({h:`Develop a ${tF[0]} ${tS[0]}`,b:`"${tS[0]}" is your most recurring silhouette (${tS[1]} signal${tS[1]>1?'s':''}). "${tF[0]}" is your top fabric. This combination is where your external signal data is pointing.`});
+  if(tSl&&tSl[1]>=2)recs.push({h:`${tSl[0]} sleeve — build it into your next tops and shirts drop`,b:`Recurring across ${tSl[1]} signals from different sources. When a sleeve detail repeats this consistently, your customer is ready for it.`});
+  if(tC&&tC[1]>=2)recs.push({h:`Colour story: ${tC[0]}`,b:`Appearing in ${tC[1]} signals. Introduce it in a proven silhouette first — test the colour without adding shape risk.`});
+  if(tO)recs.push({h:`Signals skew ${tO[0]} — check your range reflects this`,b:`Cross-reference against your 60-day Shopify bestsellers. If this occasion is strong in signals but weak in your current range, that is a product gap.`});
+  if(!recs.length){rl.innerHTML='<div style="font-size:13px;color:var(--text-secondary)">Add more signals with screenshots to generate product recommendations.</div>';return;}
+  recs.forEach(r=>{const card=document.createElement('div');card.className='rec-card';card.innerHTML=`<div class="rh">${r.h}</div><div class="rb">${r.b}</div>`;rl.appendChild(card);});
+}
+
+function renderTeam(){
+  const wk=cw();
+  const grid=document.getElementById('teamGrid');grid.innerHTML='';
+  const all=Object.values(users);
+  if(!all.length){grid.innerHTML='<div class="empty" style="grid-column:1/-1"><i class="ti ti-users"></i>No team members have signed in yet.</div>';return;}
+  const wkSigs=sigs.filter(s=>s.week===wk&&!s.blocked);
+  all.forEach(u=>{
+    const wd=u.weeks?.[wk]||{logins:0,signals:0,lastSeen:null};
+    const uSigs=wkSigs.filter(s=>s.user===u.name).length;
+    const active=uSigs>0||wd.logins>0;
+    const col=avc(u.name);
+    const ls=wd.lastSeen?new Date(wd.lastSeen).toLocaleDateString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'Never';
+    const card=document.createElement('div');card.className='tc';
+    card.innerHTML=`
+      <div class="th">
+        <div class="av" style="width:28px;height:28px;font-size:11px;background:${col}">${ini(u.name)}</div>
+        <div><div class="tn">${u.name}</div><div class="tr">${u.role}</div></div>
+      </div>
+      <div style="font-size:11px;color:var(--text-secondary);margin-bottom:5px"><span class="sdot" style="background:${active?'#1D9E75':'#E24B4A'}"></span>${active?'Active':'Not active'} this week</div>
+      <div class="tc-st"><span>${uSigs} signal${uSigs!==1?'s':''}</span><span>${wd.logins||0} login${(wd.logins||0)!==1?'s':''}</span></div>
+      <div style="font-size:10px;color:var(--text-tertiary);margin-top:4px">Last seen: ${ls}</div>`;
+    grid.appendChild(card);
+  });
+  const allEl=document.getElementById('teamAll');allEl.innerHTML='';
+  const maxT=Math.max(...all.map(u=>Object.values(u.weeks||{}).reduce((s,w)=>s+(w.signals||0),0)),1);
+  all.sort((a,b)=>Object.values(b.weeks||{}).reduce((s,w)=>s+(w.signals||0),0)-Object.values(a.weeks||{}).reduce((s,w)=>s+(w.signals||0),0)).forEach(u=>{
+    const tot=Object.values(u.weeks||{}).reduce((s,w)=>s+(w.signals||0),0);
+    const pct=Math.round((tot/maxT)*100);const col=avc(u.name);
+    const row=document.createElement('div');row.className='bar-row';row.style.marginBottom='8px';
+    row.innerHTML=`<div style="display:flex;align-items:center;gap:6px;min-width:120px"><div class="av" style="width:22px;height:22px;font-size:9px;background:${col}">${ini(u.name)}</div><span style="font-size:12px;color:var(--text-primary)">${u.name}</span></div><div class="bar-bg"><div class="bar-fill" style="width:${pct}%;background:${col}"></div></div><span class="bar-val">${tot}</span>`;
+    allEl.appendChild(row);
+  });
+}
+
+function renderArchive(){
+  const list=document.getElementById('arcList');const empty=document.getElementById('arcEmpty');
+  list.innerHTML='';
+  if(!sigs.length){empty.style.display='block';return;}
+  empty.style.display='none';
+  [...sigs].sort((a,b)=>b.id-a.id).forEach(s=>{
+    const c=conv(s.sources,s.blocked);
+    const bc=s.blocked?'sb':c.lvl===3?'s3':c.lvl===2?'s2':'s1';
+    const dots=s.sources.map((h,i)=>`<span class="dot ${h?'on':'off'}" title="${SRCS[i]}">${ABBR[i]}</span>`).join('');
+    const wl=new Date(s.week).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+    const traitsShort=s.traits?TRAIT_KEYS.filter(k=>s.traits[k]&&s.traits[k]!=='n/a').slice(0,3).map(k=>`<span class="trait">${s.traits[k]}</span>`).join(''):'';
+    const row=document.createElement('div');
+    row.style.cssText='padding:8px 0;border-bottom:0.5px solid var(--border-light)';
+    row.innerHTML=`
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+        <span style="font-size:11px;color:var(--text-tertiary);min-width:44px">${wl}</span>
+        <span style="font-size:13px;font-weight:500;color:var(--text-primary);flex:1;min-width:100px">${s.prod}</span>
+        <span style="font-size:11px;color:var(--text-secondary)">${s.cat||'—'}</span>
+        <div class="src-dots">${dots}</div>
+        <span class="sbadge ${bc}">${c.lbl}</span>
+        <span style="font-size:11px;color:var(--text-tertiary)">${s.user||'—'}</span>
+        ${s.link?`<a href="${s.link}" target="_blank" style="color:var(--blue-mid);font-size:12px"><i class="ti ti-external-link"></i></a>`:''}
+      </div>
+      ${traitsShort?`<div style="display:flex;flex-wrap:wrap;gap:3px;margin-top:4px">${traitsShort}</div>`:''}`;
+    list.appendChild(row);
+  });
+}
+
+function sw(name){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelector(`.tab[onclick="sw('${name}')"]`).classList.add('active');
+  document.getElementById('panel-'+name).classList.add('active');
+  if(name==='patterns')renderPatterns();
+  if(name==='team')renderTeam();
+  if(name==='creators')renderCreators();
+}
+
+function renderAll(){renderMetrics();renderLog();renderArchive();}
+renderAll();
+</script>
+</body>
+</html>

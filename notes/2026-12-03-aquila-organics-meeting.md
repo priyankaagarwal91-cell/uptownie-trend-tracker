@@ -31,8 +31,45 @@
 
 - **Alcohol:** grain-based.
 - **Phthalate-free:** yes.
-- **Back panel claims:** Vishwajit ji gave us a back panel showing everything we can claim. *(Photo to be added.)*
-- **To do when back at the office:** feed these answers and the back panel photo into our learnings, then cut the questions list down to what's still open.
+- **Back panel claims:** Vishwajit ji showed us a reference back panel with everything we can claim. See below.
+- **To do when back at the office:** feed these answers and the reference back panel into our learnings, then cut the questions list down to what's still open.
+
+### Reference back panel
+
+![Reference back panel](assets/2026-12-03-reference-back-panel.jpg)
+
+This is another brand's box (Scented Journeys, "Compassion Collection"), made by Unicorn Verita Blends & Fragrances, Kolhapur. Use it **only as a template** for what our back panel needs. Its brand, address and licence details are not ours to copy.
+
+**Claim icons on it (8):**
+1. Silicone free
+2. Not tested on animals
+3. FDA approved formula
+4. IFRA certified fragrances
+5. Caution: flammable
+6. Phthalate-free formula
+7. Proudly made in India
+8. Recyclable materials
+
+**Caution text:**
+> For external use only. Flammable, do not use near fire, flame or heat. Do not ingest. Store away from heat and direct sunlight. Keep out of reach of children and pets. Avoid contact with eyes.
+
+**Ingredients on their panel** (for format only, since ours will differ):
+> Ethyl Alcohol (Denat. with TBA), Fragrance, Aqua, Propylene Glycol, Benzyl Benzoate, d-Limonene, Geraniol, Linalool, Eugenol, Citronellol, Coumarin, Citric Acid, Butylated Hydroxy Toluene, Phenoxy Ethanol.
+
+The named ingredients after "Fragrance" (Benzyl Benzoate, Limonene, Linalool and so on) are allergens from the perfume oil, so **each of our 4 fragrances will have its own ingredient list**. That list has to come from Pragati or Aquila once the oils are final.
+
+**Fields our back panel needs:**
+- **Manufactured by:** Aquila's company name, address, certifications (ISO / GMP) and **Mfg. Lic. No.**
+- **Marketed by:** Uptownie's name, address, phone, Instagram, website, email, plus a QR code
+- **MRP (incl. of all taxes)** and **USP** (unit sale price)
+- **Batch No.**, **Mfg. Dt.**, **Exp. Dt.** (theirs is "3 years from Mfg. Dt.", so confirm ours with Aquila)
+
+**Questions this leaves for Vishwajit ji:**
+- Which of the 8 claims can **we** make? Is "FDA approved formula" fine for us? "Silicone free"? "Recyclable materials" depends on our monocarton.
+- Can we write "grain-based alcohol" on the panel? (Theirs says Denat. with TBA.)
+- What is our shelf life?
+- Where do **net quantity (ml)** and the **customer care details** go? They're not on this back panel.
+- Which claims and fields apply to the **solid perfume**? It's not alcohol-based and it contains petroleum jelly.
 
 ## 3. Solid perfume: reformulation
 
@@ -80,7 +117,7 @@ We need a lawyer for all our China suppliers, covering two areas:
 | 1 | **Pragati** | Send the 4 final oils to Vishwajit ji |
 | 2 | **Pragati** | Do the IFRA certification and registration |
 | 3 | **Uptownie** | Send Vishwajit ji the GST certificate, company registration, trademark documents and perfume names |
-| 4 | **Uptownie** | Add his answers (grain-based alcohol, phthalate-free, back panel claims) to our learnings. Cut the questions list down and send him only the open ones |
+| 4 | **Uptownie** | Add his answers (grain-based alcohol, phthalate-free, reference back panel) to our learnings. Cut the questions list down and send him only the open ones (see section 2) |
 | 5 | **Uptownie** | Update solid perfume copy and claims: **don't call it "natural"** (it contains petroleum jelly) |
 | 6 | **Uptownie** | Ask Aquila for solid perfume samples at **both 18–20% and 25%** oil |
 | 7 | **Uptownie** | Ask Aquila to check more bottles for leakage on this first batch |
@@ -89,6 +126,3 @@ We need a lawyer for all our China suppliers, covering two areas:
 | 10 | **Aquila** | Remake the solid perfume (white and hard) once the oils arrive |
 | 11 | **Aquila** | Recommend the best oil concentration for each fragrance once the oils arrive |
 | 12 | **Aquila** | Leakage checks: 5% after filling, a couple per carton before filling |
-
-## Pending
-- The back panel photo from Vishwajit ji, to add to section 2.

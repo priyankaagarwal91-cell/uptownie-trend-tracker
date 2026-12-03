@@ -108,6 +108,7 @@
 | 11 | **Supplier** | Quote **several budget options** for the main monocarton | — |
 | 12 | **Supplier** | Suggest a discovery set dieline (sliding) | After the 5 ml sample arrives |
 | 13 | **Supplier** | Suggest a holographic blind box structure and dieline | After the contents arrive |
+| 14 | **Suresh ji** | Share a contact for a **blister pack** vendor (so we don't need to ask Vishwajit ji) | — |
 
 ## Open questions
 - Velvet touch (~₹10) or a cheaper finish (₹4–5)? We decide after the samples.

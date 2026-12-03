@@ -130,6 +130,8 @@ We need a lawyer for all our China suppliers, covering two areas:
 | 7 | **Uptownie** | Ask Aquila to check more bottles for leakage on this first batch |
 | 8 | **Uptownie** | Write the **China agent SOP**, with the leakage check as the top priority |
 | 9 | **Uptownie** | **Hire a lawyer for the China suppliers**: trademarks, plus agreement terms and enforcement for leakage and quality |
+| 9b | **Uptownie** | Send Vishwajit ji **all open questions together**, by about 4 Dec |
 | 10 | **Aquila** | Remake the solid perfume (white and hard) once the oils arrive |
 | 11 | **Aquila** | Recommend the best oil concentration for each fragrance once the oils arrive |
 | 12 | **Aquila** | Leakage checks: 5% after filling, a couple per carton before filling |
+| 13 | **Aquila** | Start the documentation, registration and agreement process on their end *(details to confirm)* |

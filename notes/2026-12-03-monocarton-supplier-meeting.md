@@ -8,7 +8,8 @@
 
 ## TL;DR
 
-- **No metallic finish** on the 4 day-1 launch perfumes. Metallic is too common, and it costs more. We may try it on the limited editions (Fizz, After Dark).
+- **Step 1 is the 5 non-metallic perfumes** (the 4 day-1 launches plus Villain Era). Metallic is too common, and it costs more.
+- **Step 2 is the gold and silver ones** (Fizz and After Dark, the limited editions). Metallic may be tried there.
 - **Paper:** the sample stock is too thin and gets squashed. The supplier has picked a better paper and will try different GSMs of it.
 - **Finish:** keep UV. Velvet touch is the first choice, but it costs about ₹10 against ₹4–5 for other finishes, so we may have to drop to a cheaper one.
 - **Embossing is out.** It shows through on the inside of the opening flap.
@@ -18,12 +19,12 @@
 
 ---
 
-## 1. Main monocarton (day-1 launch: 4 perfumes)
+## 1. Main monocarton (step 1: the 5 non-metallic perfumes)
 
 ### Finish and print
 | Item | Decision |
 |---|---|
-| Metallic | ❌ Not for the 4 day-1 SKUs. Maybe later for Fizz and After Dark |
+| Metallic | ❌ Not for the 5 step-1 SKUs. Maybe in step 2 for Fizz and After Dark |
 | UV | ✅ Keep, as in the current samples. In production the supplier can raise the UV more than in the samples (samples stay as they are) |
 | Embossing | ❌ Dropped. It shows through on the inside of the opening flap |
 | Velvet touch | Preferred. About **₹10** against **₹4–5** for other finishes. May need to drop to a cheaper finish |
@@ -34,11 +35,13 @@
 - The paper must not be flimsy. Everything else should be as cheap as we can make it.
 
 ### Sampling plan (step by step)
-1. **Freeze the 4 day-1 SKUs first**: non-metallic, UV, velvet touch if the cost works. We only need to settle the **GSM** and the **finish**.
-2. Aditi sends the **final artwork for all panels** of **2 designs** (we may sample all 4 later).
-3. The supplier makes **final samples on several paper/GSM and finish options**: velvet touch plus the other finishes he suggests.
-4. We choose, and those choices then apply to the rest of the range.
-5. **After that**, try more options on **Fizz and After Dark**: shimmer, metallic, non-metallic, invert, or whatever Aditi suggests.
+**Step 1: the 5 non-metallic perfumes** (the 4 day-1 launches plus Villain Era)
+1. Aditi sends the **final artwork for all panels of all 5 designs**, in whatever format she and the supplier agree on.
+2. The supplier samples **all 5**. On **2 of them** he does **more variations** of paper/GSM and finish (velvet touch plus the other finishes he suggests). **Aditi and the supplier choose which 2.**
+3. From the samples we settle the base for the range: **paper/GSM, base finish, what goes on top (UV), shade, and the inside foam (colour and look).**
+
+**Step 2: the gold and silver ones (Fizz and After Dark)**
+- Once step 1 is settled, try more options on these two: shimmer, metallic, non-metallic, invert, or whatever Aditi suggests.
 
 ### Budget brief to the supplier
 - The supplier is to quote **options at several price points** so we can pick and choose.
@@ -51,7 +54,7 @@
 | Indian foam | ~₹65 | ❌ Has pinhole perforations that will show |
 | **Imported foam** | **~₹75** | ✅ **Chosen.** No paper pasting needed |
 
-- Prices are approximate. **Check the unit with the supplier** (per sheet or per piece).
+- Prices are **per foam sheet**, not per box. The supplier gave these as rough rates, so treat the figures as approximate.
 - The supplier shared the **available foam colours**. **Contrast or matching foam: not decided yet. Aditi to decide.**
 - We saw a box with this foam at the meeting and took a photo for reference.
 
@@ -89,16 +92,16 @@
 
 | # | Owner | Action | Due |
 |---|---|---|---|
-| 1 | **Aditi** | Send the supplier final artwork for **all panels of 2 designs**, in the format he needs (**confirm the format with him**) | ASAP, **first step** |
+| 1 | **Aditi** | Send the supplier final artwork for **all panels of all 5 step-1 designs**, in whatever format she and the supplier agree on. Choose with him which **2** get more variations | ASAP, **first step** |
 | 2 | **Aditi** | Choose the foam colour (contrast or matching) from the supplier's colour options | — |
-| 3 | **Aditi** | Suggest finish options for Fizz and After Dark (shimmer, metallic, non-metallic, invert…) | After the day-1 4 are frozen |
+| 3 | **Aditi** | Suggest finish options for Fizz and After Dark (shimmer, metallic, non-metallic, invert…) | Step 2, after step 1 is settled |
 | 4 | **Uptownie** | Send the **ring** to the supplier for the final die-cut | — |
 | 5 | **Uptownie** | Tell the supplier in writing: **bottle centred in the foam, ring sticking out to the left** | — |
 | 6 | **Uptownie** | Courier the **5 ml bottle and case** for the discovery set dieline | Within 2 days (~5 Dec) |
 | 7 | **Uptownie** | Send the **blind box contents** to the supplier | — |
 | 8 | **Uptownie** | Do the **blind box artwork** once the dieline arrives | After the dieline |
 | 9 | **Uptownie** | **Find a vendor** for the chips-style inner packet | — |
-| 10 | **Supplier** | Make final samples on several paper GSMs and finishes (velvet touch and alternatives), with UV | After the artwork |
+| 10 | **Supplier** | Sample all 5 step-1 designs, with extra paper/GSM and finish variations (velvet touch and alternatives) on 2 of them, all with UV | After the artwork |
 | 11 | **Supplier** | Quote **several budget options** for the main monocarton | — |
 | 12 | **Supplier** | Suggest a discovery set dieline (sliding) | After the 5 ml sample arrives |
 | 13 | **Supplier** | Suggest a holographic blind box structure and dieline | After the contents arrive |
@@ -107,6 +110,5 @@
 - Velvet touch (~₹10) or a cheaper finish (₹4–5)? We decide after the samples.
 - Final GSM?
 - Foam colour: contrast or matching?
-- Foam price unit (per sheet or per box)?
-- Sample 2 designs or all 4 day-1 designs?
+- Which 2 of the 5 designs get the extra variations? (Aditi and the supplier)
 - Who is the vendor for the blind box inner packet?

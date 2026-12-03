@@ -13,13 +13,12 @@
 
 ## Set 2: next launch
 
-| Fragrance | Oil status | Source |
-|---|---|---|
-| Villain Era | ✅ Closed | Pragati, already sent to Aquila |
-| Father Figure | ✅ Closed | Aquila's own fragrance |
-| Fizz | 🛠️ In progress (7th scent) | — |
+| Fragrance | Oil status | Source | Monocarton |
+|---|---|---|---|
+| Villain Era | ✅ Closed | Pragati, already sent to Aquila | Non-metallic (step 1 samples) |
+| After Dark (= Father Figure) | ✅ Closed | Aquila's own fragrance | Gold or silver (step 2) |
+| Fizz (the cola scent) | 🛠️ In progress (7th scent) | — | Gold or silver (step 2) |
 
 ## Open questions
-- Where does **After Dark** fit? It came up with Fizz as a limited edition in the monocarton meeting.
-- Which 2 perfumes are **gold and silver** (monocarton step 2)? Father Figure isn't in the monocarton notes yet.
-- Will set 2 have solid perfumes too?
+- **Fizz:** still being worked out.
+- **Solid perfume for set 2:** not decided yet.

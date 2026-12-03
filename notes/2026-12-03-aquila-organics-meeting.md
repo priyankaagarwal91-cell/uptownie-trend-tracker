@@ -2,17 +2,93 @@
 
 **Date:** 3 Dec 2026
 **Attendees:** Uptownie team, Vishwajit ji (Aquila Organics)
-**Status:** draft. More points may be added.
+
+---
+
+## TL;DR
+
+- We send Aquila the **4 final oils** plus our **company documents, perfume names and remaining questions**.
+- **Compliance answers he has already given:** our alcohol is **grain-based** and the product is **phthalate-free**. He also gave us a **back panel listing the claims we can make**. We won't ask these again. They go into our learnings.
+- **Solid perfume is being reformulated.** The beeswax version is too melty and grey. The new one should be **white and hard**, but because it uses **petroleum jelly we can no longer call it "natural"**.
+- **Oil concentration:** Aquila will recommend the **best % for each fragrance** once they have the oils.
+- **IFRA certification:** Pragati to do.
+- **Leakage is the biggest risk.** Aquila checks bottles before and after filling, but we also need a **China agent SOP** and a **lawyer for our China supplier agreements**.
+
+---
+
+## 1. To send to Vishwajit ji
+
+| Item | Owner |
+|---|---|
+| **4 final oils**: Aquatic, Tonka Vanilla, Rose Oud, Matcha | **Pragati** |
+| **GST certificate** | Uptownie |
+| **Company registration** | Uptownie |
+| **Trademark documents** | Uptownie |
+| **Perfume names** | Uptownie |
+| **Questions list**: only the questions he **hasn't already answered** (see section 2) | Uptownie |
+
+## 2. Compliance: already answered (don't ask again)
+
+- **Alcohol:** grain-based.
+- **Phthalate-free:** yes.
+- **Back panel claims:** Vishwajit ji gave us a back panel showing everything we can claim. *(Photo to be added.)*
+- **To do when back at the office:** feed these answers and the back panel photo into our learnings, then cut the questions list down to what's still open.
+
+## 3. Solid perfume: reformulation
+
+- **Current problem:** the natural beeswax base is **too melty and looks grey**.
+- **Target:** **white and hard**.
+- We showed Aquila the formulation we're aiming for. They already have something very similar and will **remake the samples once they get the oils**.
+- **Oil %:** Aquila suggests **18–20%**. **We want samples at both 18–20% and 25%** to test side by side.
+- ⚠️ **We can't call the solid perfume "natural" any more.** It now contains **petroleum jelly**, which gives it the hardness. Update the copy, claims and back panel to match.
+
+## 4. Perfume: oil concentration
+
+- Current samples are at **18–20%**.
+- Once Aquila has the oils, they'll **work out what % of oil was used in each perfume** and test a little higher or lower.
+- **Aquila then recommends the best concentration for each fragrance.**
+
+## 5. IFRA
+
+- **IFRA certification and registration: Pragati to do.**
+
+## 6. Leakage testing and QC
+
+### At Aquila (India)
+- **5% of bottles checked for leakage after filling.** This is definite.
+- **A couple of bottles per carton checked before filling.**
+- It's our first batch, so **push them to check more**. They may agree.
+
+### In China (internal)
+- We need to give our **sourcing agent in China an SOP**.
+- Vishwajit ji says **leakage is the main thing to check**. The agent has to check it there, before shipping.
+
+## 7. Lawyer for China suppliers (internal)
+
+We need a lawyer for all our China suppliers, covering two areas:
+1. **Trademarks.**
+2. **Leakage and quality.** What our supplier agreements say, **how we enforce them**, and **what happens to leaking bottles** (replacement, refund, who bears the cost). This could be a big problem if it isn't covered.
+
+**This has to start moving now.**
 
 ---
 
 ## Action items
 
-| # | Owner | Action | Due |
-|---|---|---|---|
-| 1 | **Pragati** (perfumer) | Send Vishwajit ji the **4 final oils**: Aquatic, Tonka Vanilla, Rose Oud, Matcha | — |
-| 2 | **Uptownie** | Send Vishwajit ji our **list of questions on the back panel** and on any other compliance points | — |
-| 3 | **Uptownie** | Send Vishwajit ji our company documents, so he has whatever he needs: **GST certificate**, **company registration**, **trademark documents** | — |
+| # | Owner | Action |
+|---|---|---|
+| 1 | **Pragati** | Send the 4 final oils to Vishwajit ji |
+| 2 | **Pragati** | Do the IFRA certification and registration |
+| 3 | **Uptownie** | Send Vishwajit ji the GST certificate, company registration, trademark documents and perfume names |
+| 4 | **Uptownie** | Add his answers (grain-based alcohol, phthalate-free, back panel claims) to our learnings. Cut the questions list down and send him only the open ones |
+| 5 | **Uptownie** | Update solid perfume copy and claims: **don't call it "natural"** (it contains petroleum jelly) |
+| 6 | **Uptownie** | Ask Aquila for solid perfume samples at **both 18–20% and 25%** oil |
+| 7 | **Uptownie** | Ask Aquila to check more bottles for leakage on this first batch |
+| 8 | **Uptownie** | Write the **China agent SOP**, with the leakage check as the top priority |
+| 9 | **Uptownie** | **Hire a lawyer for the China suppliers**: trademarks, plus agreement terms and enforcement for leakage and quality |
+| 10 | **Aquila** | Remake the solid perfume (white and hard) once the oils arrive |
+| 11 | **Aquila** | Recommend the best oil concentration for each fragrance once the oils arrive |
+| 12 | **Aquila** | Leakage checks: 5% after filling, a couple per carton before filling |
 
-## Open questions
-- Anything else from the meeting? (to be added)
+## Pending
+- The back panel photo from Vishwajit ji, to add to section 2.

@@ -123,7 +123,7 @@ We need a lawyer for all our China suppliers, covering two areas:
 |---|---|---|
 | 1 | **Pragati** | Send the 4 final oils to Vishwajit ji |
 | 2 | **Pragati** | Do the IFRA certification and registration |
-| 3 | **Uptownie** | Send Vishwajit ji the GST certificate, company registration, trademark documents and perfume names |
+| 3 | **Uptownie** | Send Vishwajit ji the GST certificate, company registration, trademark documents and perfume names. **Aquila needs these for FDA purposes** |
 | 4 | **Uptownie** | Add his answers (grain-based alcohol, phthalate-free, reference back panel) to our learnings. Cut the questions list down and send him only the open ones (see section 2) |
 | 5 | **Uptownie** | Update solid perfume copy and claims: **don't call it "natural"** (it contains petroleum jelly) |
 | 6 | **Uptownie** | Ask Aquila for solid perfume samples at **both 18–20% and 25%** oil |
@@ -134,4 +134,4 @@ We need a lawyer for all our China suppliers, covering two areas:
 | 10 | **Aquila** | Remake the solid perfume (white and hard) once the oils arrive |
 | 11 | **Aquila** | Recommend the best oil concentration for each fragrance once the oils arrive |
 | 12 | **Aquila** | Leakage checks: 5% after filling, a couple per carton before filling |
-| 13 | **Aquila** | Start the documentation, registration and agreement process on their end *(details to confirm)* |
+| 13 | **Aquila** | Start the **FDA documentation and registration**, and the agreement, on their end (using our GST, company registration and trademark documents) |

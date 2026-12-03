@@ -31,7 +31,11 @@
 
 - **Alcohol:** grain-based.
 - **Phthalate-free:** yes.
-- **Back panel claims:** Vishwajit ji showed us a reference back panel with everything we can claim. See below.
+- **Back panel claims:** Vishwajit ji confirmed that **every claim and field on the reference back panel below can be used by us**.
+- **We can print "grain-based alcohol".**
+- **Shelf life is 3 years** from the manufacturing date.
+- **Net quantity is 45 ml.**
+- From now on, **we only ask him about things that aren't on this panel**.
 - **To do when back at the office:** feed these answers and the reference back panel into our learnings, then cut the questions list down to what's still open.
 
 ### Reference back panel
@@ -40,7 +44,7 @@
 
 This is another brand's box (Scented Journeys, "Compassion Collection"), made by Unicorn Verita Blends & Fragrances, Kolhapur. Use it **only as a template** for what our back panel needs. Its brand, address and licence details are not ours to copy.
 
-**Claim icons on it (8):**
+**Claim icons on it (8). All approved for us:**
 1. Silicone free
 2. Not tested on animals
 3. FDA approved formula
@@ -62,14 +66,17 @@ The named ingredients after "Fragrance" (Benzyl Benzoate, Limonene, Linalool and
 - **Manufactured by:** Aquila's company name, address, certifications (ISO / GMP) and **Mfg. Lic. No.**
 - **Marketed by:** Uptownie's name, address, phone, Instagram, website, email, plus a QR code
 - **MRP (incl. of all taxes)** and **USP** (unit sale price)
-- **Batch No.**, **Mfg. Dt.**, **Exp. Dt.** (theirs is "3 years from Mfg. Dt.", so confirm ours with Aquila)
+- **Batch No.**, **Mfg. Dt.**, **Exp. Dt.: 3 years from Mfg. Dt.** (confirmed)
+- **Net quantity: 45 ml**
+- Ingredients: start with **grain-based alcohol**
 
-**Questions this leaves for Vishwajit ji:**
-- Which of the 8 claims can **we** make? Is "FDA approved formula" fine for us? "Silicone free"? "Recyclable materials" depends on our monocarton.
-- Can we write "grain-based alcohol" on the panel? (Theirs says Denat. with TBA.)
-- What is our shelf life?
-- Where do **net quantity (ml)** and the **customer care details** go? They're not on this back panel.
-- Which claims and fields apply to the **solid perfume**? It's not alcohol-based and it contains petroleum jelly.
+**Answered by Vishwajit ji:** all 8 claims can be used. Grain-based alcohol can be printed. Shelf life is 3 years. Net quantity is 45 ml.
+
+**Still open (only questions that go beyond this panel):**
+- The **per-fragrance ingredient and allergen list** for each of the 4 oils (from Pragati or Aquila).
+- **Customer care details:** are they needed, and where do they go? They're not on the reference panel.
+- **Solid perfume back panel:** which claims and fields apply? It isn't alcohol-based and it now contains petroleum jelly, so it can't be called "natural".
+- Internal: "Recyclable materials" should match whatever paper and finish we end up choosing for the monocarton.
 
 ## 3. Solid perfume: reformulation
 

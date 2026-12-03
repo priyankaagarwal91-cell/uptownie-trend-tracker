@@ -16,6 +16,15 @@
 
 ---
 
+## Day-1 launch range
+
+| Fragrance | EDP (liquid, 45 ml) | Solid perfume |
+|---|---|---|
+| Aquatic | ✅ | ❌ |
+| Tonka Vanilla | ✅ | ✅ |
+| Rose Oud | ✅ | ✅ |
+| Matcha | ✅ | ✅ |
+
 ## 1. To send to Vishwajit ji
 
 | Item | Owner |
@@ -82,6 +91,7 @@ The named ingredients after "Fragrance" (Benzyl Benzoate, Limonene, Linalool and
 
 - **Current problem:** the natural beeswax base is **too melty and looks grey**.
 - **Target:** **white and hard**.
+- **The solid perfume comes in 3 fragrances: Tonka Vanilla, Rose Oud and Matcha.** There's no Aquatic solid.
 - We showed Aquila the formulation we're aiming for. They already have something very similar and will **remake the samples once they get the oils**.
 - **Oil %:** Aquila suggests **18–20%**. **We want samples at both 18–20% and 25%** to test side by side.
 - ⚠️ **We can't call the solid perfume "natural" any more.** It now contains **petroleum jelly**, which gives it the hardness. Update the copy, claims and back panel to match.

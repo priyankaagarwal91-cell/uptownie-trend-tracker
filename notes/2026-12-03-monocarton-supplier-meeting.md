@@ -38,6 +38,7 @@
 **Step 1: the 5 non-metallic perfumes** (the 4 day-1 launches plus Villain Era)
 1. Aditi sends the **final artwork for all panels of all 5 designs**, in whatever format she and the supplier agree on.
 2. The supplier samples **all 5**. On **2 of them** he does **more variations** of paper/GSM and finish (velvet touch plus the other finishes he suggests). **Aditi and the supplier choose which 2.**
+- **There are no box samples before the artwork.** Aditi asked for box and foam samples up front, but the supplier can only make samples of our boxes once he has our **print files**. He prints them and gives them to Aditi, and she gives her feedback from those.
 3. From the samples we settle the base for the range: **paper/GSM, base finish, what goes on top (UV), shade, and the inside foam (colour and look).**
 
 **Step 2: the gold and silver ones (Fizz and After Dark)**
@@ -56,6 +57,7 @@
 
 - Prices are **per foam sheet**, not per box. The supplier gave these as rough rates, so treat the figures as approximate.
 - The supplier shared the **available foam colours**. **Contrast or matching foam: not decided yet. Aditi to decide.**
+- **There are no physical foam samples up front.** The supplier can share **pictures** of the foam colours and will try to match the colour Aditi picks as closely as he can.
 - We saw a box with this foam at the meeting and took a photo for reference.
 
 ### Box structure
@@ -93,7 +95,7 @@
 | # | Owner | Action | Due |
 |---|---|---|---|
 | 1 | **Aditi** | Send the supplier final artwork for **all panels of all 5 step-1 designs**, in whatever format she and the supplier agree on. Choose with him which **2** get more variations | ASAP, **first step** |
-| 2 | **Aditi** | Choose the foam colour (contrast or matching) from the supplier's colour options | — |
+| 2 | **Aditi** | Choose the foam colour (contrast or matching), using the supplier's pictures. He will match it as closely as he can | — |
 | 3 | **Aditi** | Suggest finish options for Fizz and After Dark (shimmer, metallic, non-metallic, invert…) | Step 2, after step 1 is settled |
 | 4 | **Uptownie** | Send the **ring** to the supplier for the final die-cut | — |
 | 5 | **Uptownie** | Tell the supplier in writing: **bottle centred in the foam, ring sticking out to the left** | — |
@@ -101,7 +103,8 @@
 | 7 | **Uptownie** | Send the **blind box contents** to the supplier | — |
 | 8 | **Uptownie** | Do the **blind box artwork** once the dieline arrives | After the dieline |
 | 9 | **Uptownie** | **Find a vendor** for the chips-style inner packet | — |
-| 10 | **Supplier** | Sample all 5 step-1 designs, with extra paper/GSM and finish variations (velvet touch and alternatives) on 2 of them, all with UV | After the artwork |
+| 9a | **Supplier** | Share pictures of the available foam colours with Aditi | — |
+| 10 | **Supplier** | Print sample boxes from the print files and hand them to Aditi for feedback. Sample all 5 step-1 designs, with extra paper/GSM and finish variations (velvet touch and alternatives) on 2 of them, all with UV | After the artwork |
 | 11 | **Supplier** | Quote **several budget options** for the main monocarton | — |
 | 12 | **Supplier** | Suggest a discovery set dieline (sliding) | After the 5 ml sample arrives |
 | 13 | **Supplier** | Suggest a holographic blind box structure and dieline | After the contents arrive |
